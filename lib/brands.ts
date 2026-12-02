@@ -24,6 +24,7 @@ export interface MenuItem {
   name: string;
   price: string;
   photo?: string;
+  note?: string; // 지점·옵션 보조 문구
 }
 
 export interface ReservationLink {
@@ -103,8 +104,8 @@ export const brands: Brand[] = [
     cuisine: '한정식',
     cuisineJa: '韓定食',
     menuHighlights: [
-      { name: '봉우리 정식', price: '65,000원', photo: '/images/brands/story/bongwoori/menu1.jpg' },
-      { name: '식객 정식', price: '78,000원', photo: '/images/brands/story/bongwoori/menu2.jpg' },
+      { name: '봉우리 정식', price: '70,000원', note: '을지로점 기준', photo: '/images/brands/story/bongwoori/menu1.jpg' },
+      { name: '식객 정식', price: '88,000원', note: '역삼 본점·을지로점 동일가', photo: '/images/brands/story/bongwoori/menu2.jpg' },
       { name: '명인 정식', price: '150,000원', photo: '/images/brands/story/bongwoori/menu3.jpg' },
     ],
     reservationLinks: [
@@ -205,13 +206,13 @@ export const brands: Brand[] = [
     menuHighlights: [
       { name: '손만두 떡국', price: '18,000원', photo: '/images/brands/story/jinjin-mandu/menu1.jpg' },
       { name: '손만두 술국', price: '19,000원', photo: '/images/brands/story/jinjin-mandu/menu2.jpg' },
-      { name: '수육 곰탕', price: '20,000원', photo: '/images/brands/story/jinjin-mandu/menu4.jpg' },
+      { name: '수육 곰탕', price: '22,000원', note: '시청점 기준', photo: '/images/brands/story/jinjin-mandu/menu4.jpg' },
       { name: '평양냉면', price: '17,000원', photo: '/images/brands/story/jinjin-mandu/menu5.jpg' },
       { name: '가오리 회 냉면', price: '18,000원', photo: '/images/brands/story/jinjin-mandu/menu6.jpg' },
-      { name: '녹두전', price: '14,000원', photo: '/images/brands/story/jinjin-mandu/menu7.jpg' },
-      { name: '어복쟁반 (2인)', price: '73,000원', photo: '/images/brands/story/jinjin-mandu/menu3.jpg' },
+      { name: '녹두전', price: '15,000원', note: '시청점 기준', photo: '/images/brands/story/jinjin-mandu/menu7.jpg' },
+      { name: '어복쟁반 (2인)', price: '78,000원', note: '시청점 기준 · 기본 맛 2인 가격', photo: '/images/brands/story/jinjin-mandu/menu3.jpg' },
       { name: '여의도 불고기 전골 (2인)', price: '69,000원', photo: '/images/brands/story/jinjin-mandu/menu8.jpg' },
-      { name: '모듬전', price: '37,000원', photo: '/images/brands/story/jinjin-mandu/menu9.jpg' },
+      { name: '모듬전', price: '39,000원', note: '시청점 기준', photo: '/images/brands/story/jinjin-mandu/menu9.jpg' },
     ],
     reservationLinks: [
       { location: '시청점', url: 'https://app.catchtable.co.kr/ct/shop/jinjinmanducityhall' },
@@ -266,12 +267,12 @@ export const brands: Brand[] = [
     cuisine: '소바',
     cuisineJa: 'そば',
     menuHighlights: [
-      { name: '자루 메밀면', price: '14,000원', photo: '/images/brands/story/jinkawa/menu1.jpg' },
-      { name: '우나기동', price: '35,000원', photo: '/images/brands/story/jinkawa/menu2.jpg' },
-      { name: '사시미 & 스시 정식', price: '37,000원~49,000원', photo: '/images/brands/story/jinkawa/menu3.jpg' },
-      { name: '스키야키 우동나베 코스', price: '49,000원', photo: '/images/brands/story/jinkawa/menu4.jpg' },
-      { name: '가이세키 코스', price: '59,000원', photo: '/images/brands/story/jinkawa/menu5.jpg' },
-      { name: '셰프 스페셜 코스', price: '79,000원', photo: '/images/brands/story/jinkawa/menu6.jpg' },
+      { name: '자루 메밀면', price: '14,000원~16,000원', note: '한국본점 15,000원 / 롯데월드몰점 16,000원 / 롯데백화점 부산본점 14,000원', photo: '/images/brands/story/jinkawa/menu1.jpg' },
+      { name: '우나기동', price: '29,000원~35,000원', note: '한국본점 우나기동 35,000원 / 롯데월드몰점 우나기동+오차즈케 35,000원 / 롯데백화점 부산본점 우나기동+오차즈케 29,000원', photo: '/images/brands/story/jinkawa/menu2.jpg' },
+      { name: '사시미 & 스시 정식', price: '33,000원~55,000원', note: '일반/특 — 한국본점 39,000원/53,000원 / 롯데월드몰점 39,000원/55,000원 / 롯데백화점 부산본점 33,000원/43,000원', photo: '/images/brands/story/jinkawa/menu3.jpg' },
+      { name: '스키야키 우동나베 코스', price: '59,000원', note: '한국본점 기준', photo: '/images/brands/story/jinkawa/menu4.jpg' },
+      { name: '가이세키 코스', price: '69,000원', note: '한국본점 기준', photo: '/images/brands/story/jinkawa/menu5.jpg' },
+      { name: '셰프 스페셜 코스', price: '89,000원', note: '한국본점 기준 · 평일 디너·주말', photo: '/images/brands/story/jinkawa/menu6.jpg' },
     ],
     reservationLinks: [
       { location: '역삼점 (한국본점)', url: 'https://app.catchtable.co.kr/ct/shop/jinkawa_yeoksam' },
@@ -326,9 +327,9 @@ export const brands: Brand[] = [
     cuisine: '돈카츠',
     cuisineJa: 'とんかつ',
     menuHighlights: [
-      { name: '로스 카츠 (등심)', price: '17,000원', photo: '/images/brands/story/bunjiro/menu1.jpg' },
-      { name: '히레 카츠 (안심)', price: '19,000원', photo: '/images/brands/story/bunjiro/menu2.jpg' },
-      { name: '통 모짜렐라 치즈 카츠', price: '21,000원', photo: '/images/brands/story/bunjiro/menu3.jpg' },
+      { name: '로스 카츠 (등심)', price: '16,000원~17,000원', note: '타임빌라스 수원점 16,000원 / 한국본점·사운즈한남점·롯데월드몰점 17,000원', photo: '/images/brands/story/bunjiro/menu1.jpg' },
+      { name: '히레 카츠 (안심)', price: '18,000원~19,000원', note: '타임빌라스 수원점 18,000원 / 한국본점·사운즈한남점·롯데월드몰점 19,000원', photo: '/images/brands/story/bunjiro/menu2.jpg' },
+      { name: '통 모짜렐라 치즈 카츠', price: '20,000원~21,000원', note: '타임빌라스 수원점 20,000원 / 한국본점·사운즈한남점·롯데월드몰점 21,000원', photo: '/images/brands/story/bunjiro/menu3.jpg' },
       { name: '냉소바 정식', price: '24,000원', photo: '/images/brands/story/bunjiro/menu4.jpg' },
       { name: '카케 온우동 정식', price: '24,000원', photo: '/images/brands/story/bunjiro/menu5.jpg' },
       { name: '수제 숙성 카레', price: '4,000원', photo: '/images/brands/story/bunjiro/menu6.jpg' },
@@ -376,11 +377,11 @@ export const brands: Brand[] = [
     cuisineJa: 'プレミアム寿司',
     chefPhoto: '/images/brands/story/daisen/artisan.jpg',
     menuHighlights: [
-      { name: '[런치] 사시미 스시 정식', price: '49,000원', photo: '/images/brands/story/daisen/menu1.jpg' },
-      { name: '[런치] 모듬 스시 정식', price: '39,000원~45,000원', photo: '/images/brands/story/daisen/menu2.jpg' },
-      { name: '[런치] 후토마끼 정식', price: '35,000원', photo: '/images/brands/story/daisen/menu3.jpg' },
+      { name: '[런치] 사시미 스시 정식', price: '55,000원', note: '사시미 6p·스시 6p 기준', photo: '/images/brands/story/daisen/menu1.jpg' },
+      { name: '[런치] 모듬 스시', price: '45,000원~49,000원', note: '일반 10p 45,000원 / 특 12p 49,000원 · 템푸라+우동 정식 +10,000원', photo: '/images/brands/story/daisen/menu2.jpg' },
+      { name: '[런치] 후토마끼', price: '39,000원', note: '템푸라+우동 정식 +10,000원', photo: '/images/brands/story/daisen/menu3.jpg' },
       { name: '런치 코스', price: '73,000원', photo: '/images/brands/story/daisen/menu4.jpg' },
-      { name: '디너 코스', price: '77,000원~150,000원', photo: '/images/brands/story/daisen/menu5.jpg' },
+      { name: '디너 코스', price: '83,000원~160,000원', note: '디너 코스 83,000원 / 다이센 코스 120,000원 / 시그니처 코스 160,000원', photo: '/images/brands/story/daisen/menu5.jpg' },
       { name: '단품 요리', price: '', photo: '/images/brands/story/daisen/menu6.jpg' },
     ],
     reservationLinks: [
@@ -420,12 +421,12 @@ export const brands: Brand[] = [
     cuisine: '일식',
     cuisineJa: '和食',
     menuHighlights: [
-      { name: '등심 돈카츠', price: '13,900원', photo: '/images/brands/story/takumi-nagasaki/menu1.jpg' },
-      { name: '통 모짜렐라 치즈 카츠', price: '17,900원', photo: '/images/brands/story/takumi-nagasaki/menu2.jpg' },
+      { name: '등심 돈카츠', price: '12,900원~15,000원', note: '고속터미널점 13,900원 / 용산 아이파크몰점 15,000원 / 롯데백화점 광복점 12,900원 · 기본가, 추가 정식 옵션 별도', photo: '/images/brands/story/takumi-nagasaki/menu1.jpg' },
+      { name: '통 모짜렐라 치즈 카츠', price: '16,900원~18,000원', note: '고속터미널점 17,900원 / 용산 아이파크몰점 18,000원 / 롯데백화점 광복점 16,900원 · 기본가, 추가 정식 옵션 별도', photo: '/images/brands/story/takumi-nagasaki/menu2.jpg' },
       { name: '카츠동', price: '14,900원~16,900원', photo: '/images/brands/story/takumi-nagasaki/menu3.jpg' },
       { name: '규동 정식', price: '10,900원', photo: '/images/brands/story/takumi-nagasaki/menu4.jpg' },
-      { name: '자루 소바', price: '12,900원', photo: '/images/brands/story/takumi-nagasaki/menu5.jpg' },
-      { name: '우삼겹 우동', price: '14,900원', photo: '/images/brands/story/takumi-nagasaki/menu6.jpg' },
+      { name: '자루 소바', price: '10,900원~12,900원', note: '고속터미널점 12,900원 / 롯데백화점 광복점 10,900원 · 기본가, 추가 정식 옵션 별도', photo: '/images/brands/story/takumi-nagasaki/menu5.jpg' },
+      { name: '우삼겹 우동', price: '13,900원~14,900원', note: '고속터미널점 14,900원 / 롯데백화점 광복점 13,900원 · 기본가, 추가 정식 옵션 별도', photo: '/images/brands/story/takumi-nagasaki/menu6.jpg' },
     ],
   },
   {
