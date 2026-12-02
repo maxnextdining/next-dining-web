@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { brands, getBrandById } from "@/lib/brands";
-import { fetchBrandMenu } from "@/lib/menu-sheets";
+import { fetchBrandMenu, buildOffer } from "@/lib/menu-sheets";
 import { fetchBrandInfoById, fetchBrandStories, fetchBrandInfo, fetchStoreInfo } from "@/lib/sheets-cms";
 import type { Metadata } from "next";
 import BrandDetailContent from "@/components/pages/BrandDetailContent";
@@ -115,11 +115,12 @@ export default async function JaBrandDetailPage({ params }: Props) {
     cafe: "カフェ",
   };
 
-  const menuItems: { name: string; price: string; photo?: string }[] =
+  const menuItems: { name: string; price: string; photo?: string; note?: string }[] =
     sheetMenu.length > 0
       ? sheetMenu.map((m, i) => ({
           name: m.menuName,
           price: m.price,
+          note: m.note || undefined,
           photo: brand.menuHighlights?.[i]?.photo,
         }))
       : (brand.menuHighlights ?? []);
@@ -163,7 +164,7 @@ export default async function JaBrandDetailPage({ params }: Props) {
                 hasMenuItem: menuItems.map((item) => ({
                   "@type": "MenuItem",
                   name: item.name,
-                  offers: { "@type": "Offer", price: item.price, priceCurrency: "KRW" },
+                  offers: buildOffer(item.price),
                 })),
               },
             },
