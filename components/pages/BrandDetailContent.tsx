@@ -45,6 +45,7 @@ interface MenuItem {
   name: string;
   price: string;
   photo?: string;
+  note?: string;
 }
 
 interface JaStoreOverride {
@@ -474,6 +475,9 @@ export default function BrandDetailContent({
                           {item.price}
                         </span>
                       </div>
+                      {item.note && (
+                        <p className="mt-3 text-xs leading-relaxed text-[#8A8A8A] font-body">{item.note}</p>
+                      )}
                     </div>
                   </div>
                 </ScrollReveal>
