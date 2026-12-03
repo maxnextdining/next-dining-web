@@ -166,7 +166,7 @@ export const brands: Brand[] = [
     locations: [
       { name: '여의도점', address: '서울 영등포구 국제금융로8길 34 오륜빌딩 3층', status: 'active', phone: '0507-1480-8052', hours: '월~금 11:00~21:00 (BT 15:00~17:00) / 토,일 휴무' },
       { name: '국회점', address: '서울 영등포구 국회대로72길 11 프린스텔', status: 'active', phone: '0507-1318-5454', hours: '매일 11:00~21:00 (BT 15:00~17:00)' },
-      { name: '시청점', address: '서울 중구 을지로 6, JEI재능교육빌딩 1층', status: 'active', phone: '0507-1387-8573', hours: '매일 11:00~21:00 (BT 15:00~17:00)' },
+      { name: '시청점', address: '서울 중구 을지로 6, JEI재능교육빌딩 1층', status: 'active', phone: '0507-1387-8573', hours: '매일 11:00~22:00 (BT 16:00~17:00)' },
     ],
     chefPhoto: '/images/brands/story/jinjin-mandu/artisan.jpg',
     image: '/images/brands/jinjin-mandu.jpg',
@@ -239,12 +239,12 @@ export const brands: Brand[] = [
     },
     chefPhoto: '/images/brands/story/jinkawa/artisan.jpg',
     locations: [
-      { name: '역삼점 (한국본점)', address: '서울 강남구 논현로94길 25-3, B1', status: 'active', phone: '0507-1421-8853', hours: '평일 11:30~22:30 (BT 14:30~17:30) / 주말 12:00~21:30' },
+      { name: '역삼점 (한국본점)', address: '서울 강남구 논현로94길 25-3, B1', status: 'active', phone: '0507-1421-8853', hours: '평일 11:30~22:00 (BT 14:30~17:00) / 주말 12:00~21:30 (BT 15:00~17:00)' },
       { name: '여의도점', address: '서울 영등포구 국제금융로2길 17 씨티플라자 3층', status: 'active' },
       { name: '을지로점', address: '서울 중구 을지로5길 19 페럼타워 지하1층', status: 'active' },
       { name: '광화문점', address: '서울 종로구 종로1길 50 더케이트윈타워 지하1층', status: 'active' },
-      { name: '잠실롯데월드몰점', address: '서울 송파구 올림픽로 300, 롯데월드몰 6층', status: 'active', phone: '0507-1349-4625', hours: '매일 10:30~22:00 (BT 15:00~17:00)' },
-      { name: '부산 롯데백화점점', address: '부산 부산진구 가야대로 772, 롯데백화점 부산본점 9층', status: 'active', phone: '051-810-3997', hours: '매일 10:30~20:30' },
+      { name: '잠실롯데월드몰점', address: '서울 송파구 올림픽로 300, 롯데월드몰 6층', status: 'active', phone: '0507-1349-4625', hours: '매일 10:30~22:00' },
+      { name: '부산 롯데백화점점', address: '부산 부산진구 가야대로 772, 롯데백화점 부산본점 9층', status: 'active', phone: '051-810-3997', hours: '매일 10:30~21:00' },
 
     ],
     image: '/images/brands/jinkawa.jpg',
@@ -309,7 +309,7 @@ export const brands: Brand[] = [
     chefPhoto: '/images/brands/story/bunjiro/artisan.jpg',
     locations: [
       { name: '한국본점 (명동)', address: '서울 중구 남대문로 81, 롯데백화점 본점 13층', status: 'active', phone: '02-726-4337', hours: '매일 10:30~21:00 (LO 20:00)' },
-      { name: '사운즈한남점', address: '서울 용산구 대사관로 35, 사운즈한남 1층', status: 'active', phone: '02-794-2648', hours: '매일 11:00~22:00 (BT 15:00~17:00)' },
+      { name: '사운즈한남점', address: '서울 용산구 대사관로 35, 사운즈한남 1층', status: 'active', phone: '02-794-2648', hours: '매일 11:00~20:30 (LO 20:00)' },
       { name: '타임빌라스 수원점', address: '경기 수원시 권선구 세화로 134, 타임빌라스 수원 3층', status: 'active', phone: '0507-1361-8572', hours: '매일 10:30~22:00 (LO 21:00)' },
       { name: '롯데월드몰점', address: '서울 송파구 올림픽로 300, 롯데월드몰 5층', status: 'active', phone: '02-3213-4581', hours: '매일 10:30~22:00' },
       { name: '롯데백화점 잠실점', address: '서울 송파구 잠실 롯데백화점', status: 'coming-soon' },
